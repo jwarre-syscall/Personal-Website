@@ -1,73 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>My Website</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jerome Warren — Personal Website</title>
+    <link rel="stylesheet" href="aero.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-container">
+        <h1 class="site-title"><a href="index.html">Jerome Warren</a></h1>
+        <nav class="main-nav" aria-label="Primary">
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="experience.html">Experience</a>
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link" href="education.html">Education</a>
+          <a class="nav-link" href="skills.html">Skills</a>
+        </nav>
+        <div class="header-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Switch to dark theme" aria-pressed="false">◐</button>
+          <a href="Resume_Jerome_Warren_2026.pdf" id="downloadResume" class="btn" download>Download resume</a>
+          <a href="https://github.com/jwarre-syscall" target="_blank" rel="noopener" class="icon-link" title="GitHub">
+            <img src="assets/github.svg" alt="GitHub"/>
+          </a>
+          <a href="https://www.linkedin.com/in/jerome-warren-675184329/" target="_blank" rel="noopener" class="icon-link" title="LinkedIn">
+            <img src="assets/linkedin.svg" alt="LinkedIn"/>
+          </a>
+        </div>
+      </div>
+    </header>
 
-   <style>
-      .nav-link {
-         color: white;
-         margin: 0 20px;
-         text-decoration: none;
-         font-size: 18px;
-         transition: 0.3s;
-      }
+    <main class="container">
+      <section id="about" class="hero">
+        <div class="section-box">
+          <div class="aero-orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h2>Game Programming &amp; Software Development</h2>
+          <p>I’m a Computer Science student at Kent State University. I build gameplay systems in C++ and Unreal Engine, and I’ve worked with Unity and Godot. My other projects include Python systems, React and TypeScript web apps, and a SwiftUI iPhone prototype.</p>
+          <a class="btn" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
 
-      .nav-link:hover {
-         color: #8A2BE2;
-      }
+      <section id="resume">
+        <div class="section-box">
+          <h2>Resume</h2>
+          <p><a href="Resume_Jerome_Warren_2026.pdf">Open resume PDF</a></p>
+          <div class="resume-wrapper">
+            <iframe id="resumeFrame" src="Resume_Jerome_Warren_2026.pdf" title="Jerome Warren resume preview" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
 
-      .header-link {
-         color: white;
-         text-decoration: none;
-         transition: 0.3s;
-      }
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Jerome Warren</div>
+    </footer>
 
-      .header-link:hover {
-         color: #8A2BE2;
-      }
-
-      .contact-link {
-         color: white;
-         text-decoration: none;
-         transition: 0.3s;
-      }
-
-      .contact-link:hover {
-         color: #8A2BE2;
-      }
-   </style>
-</head>
-<body style="background-color:#07001B;">
-   <h1 style="color:white; text-align:center;">
-      <a href="index.html" class="header-link">Jerome Warren</a>
-   </h1>
-
-   <nav style="text-align:center; margin:20px 0;">
-   <a href="about.html" class="nav-link">About</a>
-   <a href="experience.html" class="nav-link">Experience</a>
-   <a href="education.html" class="nav-link">Education</a>
-   <a href="projects.html" class="nav-link">Projects</a>
-   <a href="skills.html" class="nav-link">Skills</a>
-   </nav>
-
-   <hr style="margin-top:20px;">
-   <hr style="margin:20px 0;">
-
-   <h2 style= "color:white; text-align:center;">Introduction</h2>
-   <hr style="margin:20px 0;">
-   <p style="color:white; text-align:center;">Hi, I'm Jerome and this is my website.</p>
-   <p style="color:white; text-align:center;">Take a look around and you'll learn some more about me.</p>
-   <hr style="margin:20px 0;">
-
-   <address style="text-align:center; margin-top:20px; margin-bottom:40px;">
-      <h2>
-         <a href="https://github.com/jwarre-syscall" class="contact-link">
-            Contact Me
-         </a>
-      </h2>
-   </address>
-
-</body>
+    <script src="aero.js"></script>
+  </body>
 </html>

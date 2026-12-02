@@ -1,92 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>My Website</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jerome Warren — Projects</title>
+    <link rel="stylesheet" href="aero.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-container">
+        <h1 class="site-title"><a href="index.html">Jerome Warren</a></h1>
+        <nav class="main-nav" aria-label="Primary">
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="experience.html">Experience</a>
+          <a class="nav-link" href="projects.html" aria-current="page">Projects</a>
+          <a class="nav-link" href="education.html">Education</a>
+          <a class="nav-link" href="skills.html">Skills</a>
+        </nav>
+        <div class="header-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Switch to dark theme" aria-pressed="false">◐</button>
+          <a href="Resume_Jerome_Warren_2026.pdf" id="downloadResume" class="btn" download>Download resume</a>
+          <a href="https://github.com/jwarre-syscall" target="_blank" rel="noopener" class="icon-link" title="GitHub">
+            <img src="assets/github.svg" alt="GitHub"/>
+          </a>
+          <a href="https://www.linkedin.com/in/jerome-warren-675184329/" target="_blank" rel="noopener" class="icon-link" title="LinkedIn">
+            <img src="assets/linkedin.svg" alt="LinkedIn"/>
+          </a>
+        </div>
+      </div>
+    </header>
 
-   <style>
-      .nav-link {
-         color: white;
-         margin: 0 20px;
-         text-decoration: none;
-         font-size: 18px;
-         transition: 0.3s;
-      }
+    <main class="container">
+      <section id="projects">
+        <div class="section-box">
+          <h2>Projects</h2>
+          <div class="project-grid">
+            <article class="job">
+              <h3>Individual Study — Unreal Engine Zombie Shooter</h3>
+              <p class="meta">Unreal Engine · Blueprints · C++</p>
+              <p>Built the grappling-hook mechanic in Blueprints and wrote the assault rifle system in C++. Worked on a four-person team with animation and game-design students.</p>
+            </article>
+            <article class="job">
+              <h3>Is Anyone There? — Spaceship Escape Room</h3>
+              <p class="meta">Team game project · 10 contributors</p>
+              <p>Programmed a wire-routing puzzle and a memory game, and created door assets. Delivered playable builds through weekly sprints.</p>
+              <p class="project-links"><a href="https://cs33901-team-alpha.github.io/Is-Anyone-There/">Play Is Anyone There?</a> <a href="https://github.com/CS33901-Team-Alpha/Is-Anyone-There">View source</a></p>
+            </article>
+            <article class="job">
+              <h3>Caveman with a Gun</h3>
+              <p class="meta">Godot · Kent Hackathon</p>
+              <p>Built player movement and bullet-shooting mechanics on a three-person hackathon team.</p>
+            </article>
+            <article class="job">
+              <h3>World Wide Water</h3>
+              <p class="meta">JavaScript · HTML · CSS</p>
+              <p>Built a responsive educational browser game for charity: water, with keyboard and touch controls, shooting and collision systems, progression goals, and win/loss screens.</p>
+              <p class="project-links"><a href="https://jwarre-syscall.github.io/charity-water-webgame/">Play World Wide Water</a></p>
+            </article>
+            <article class="job">
+              <h3>Forge — Strength and Nutrition Journal</h3>
+              <p class="meta">React · TypeScript · SwiftUI · AI-assisted development</p>
+              <p>Built a browser journal and a native iPhone prototype for tracking workouts and nutrition, with goal modes, local persistence, and HealthKit step and workout export.</p>
+            </article>
+            <article class="job">
+              <h3>Solana Market Engine</h3>
+              <p class="meta">Python · Personal project · In progress</p>
+              <p>Built a market-monitoring and trade-lifecycle system with signal ranking, layered safety gates, circuit breakers, exposure limits, persistent transaction state, and recovery and reconciliation.</p>
+            </article>
+            <article class="job">
+              <h3>L’Oréal Routine Builder</h3>
+              <p class="meta">JavaScript · HTML · CSS · Cloudflare Workers</p>
+              <p>Built a searchable product catalog and an AI-assisted routine builder for a course project. Users can filter products by category, save their selection in the browser, and ask follow-up questions about their generated routine.</p>
+              <p class="project-links"><a href="https://jwarre-syscall.github.io/08-prj-loreal-chatbot/">Open Routine Builder</a> <a href="https://github.com/jwarre-syscall/08-prj-loreal-chatbot">View Routine Builder source</a></p>
+            </article>
+            <article class="job">
+              <h3>Intel Sustainability Projects</h3>
+              <p class="meta">JavaScript · HTML · CSS</p>
+              <p>Created a responsive sustainability timeline and an event check-in prototype with personalized greetings, attendance totals, team counts, and goal progress.</p>
+            </article>
+            <article class="job">
+              <h3>Greenery — Indoor Plant Website</h3>
+              <p class="meta">HTML · Five-person team</p>
+              <p>Contributed front-end development and project coordination for an indoor-plant website.</p>
+              <p class="project-links"><a href="https://github.com/Greeneery/main">View Greenery repository</a></p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
 
-      .nav-link:hover {
-         color: #8A2BE2;
-      }
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Jerome Warren</div>
+    </footer>
 
-      .header-link {
-         color: white;
-         text-decoration: none;
-         transition: 0.3s;
-      }
-
-      .header-link:hover {
-         color: #8A2BE2;
-      }
-
-      .contact-link {
-         color: white;
-         text-decoration: none;
-         transition: 0.3s;
-      }
-
-      .contact-link:hover {
-         color: #8A2BE2;
-      }
-
-      .active {
-         color: #8A2BE2;
-         font-weight: bold;
-      }
-   </style>
-</head>
-<body style="background-color:#07001B;">
-   <h1 style="color:white; text-align:center;">
-      <a href="index.html" class="header-link">Jerome Warren</a>
-   </h1>
-
-   <nav style="text-align:center; margin:20px 0;">
-   <a href="about.html" class="nav-link">About</a>
-   <a href="experience.html" class="nav-link">Experience</a>
-   <a href="education.html" class="nav-link">Education</a>
-   <a href="projects.html" class="nav-link active">Projects</a>
-   <a href="skills.html" class="nav-link">Skills</a>
-   </nav>
-
-   <hr style="margin-top:20px;">
-   <hr style="margin:20px 0;">
-
-
-   <h2 style= "color:white; text-align:center;">Projects</h2>
-
-   <hr style="margin:20px 0;">
-   <h3 style="color:white; text-align:center;">Individual Study</h3>
-   <h4 style="color:white; text-align:center;">August 2025 - 2026, Kent State University</h4>
-   <p style="color:white; text-align:center;">This involved working with the animation and game design students as an experimental group which was testing to see if this would be possible for the computer science capstone.</p>
-   <p style="color:white; text-align:center;">This experience mainly involved working in unreal with my classmates in order to make a game with some substance.</p>
-   <hr style="margin:20px 0;">
-   <h3 style="color:white; text-align:center;">Software Engineering</h3>
-   <h4 style="color:white; text-align:center;">August 2025 - 2026, Kent State University</h4>
-   <p style="color:white; text-align:center;">This involved working with numerous of my classmates during a chaotic process of delivering a working product at the end of every week.</p>
-   <p style="color:white; text-align:center;">It was challenging but this experience helped me realize what I could accomplish with a large team of people.</p>
-   <hr style="margin:20px 0;">
-   <h3 style="color:white; text-align:center;">Extraneous Computer Science Classes</h3>
-   <h4 style="color:white; text-align:center;">August 2025 - Present, Kent State University</h4>
-   <p style="color:white; text-align:center;">I've taken numerous other classes that have helped me reach my current position and have given me some confidence in my craft.</p>
-   <p style="color:white; text-align:center;">To name a few Game Engine Concepts, CS3, and HIC.</p>
-   <hr style="margin:20px 0;">
-
-   <address style="text-align:center; margin-top:20px; margin-bottom:40px;">
-      <h2>
-         <a href="https://github.com/jwarre-syscall" class="contact-link">
-            Contact Me
-         </a>
-      </h2>
-   </address>
-
-</body>
+    <script src="aero.js"></script>
+  </body>
 </html>

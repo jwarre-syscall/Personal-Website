@@ -1,79 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>My Website</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jerome Warren — Education</title>
+    <link rel="stylesheet" href="aero.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-container">
+        <h1 class="site-title"><a href="index.html">Jerome Warren</a></h1>
+        <nav class="main-nav" aria-label="Primary">
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="experience.html">Experience</a>
+          <a class="nav-link" href="projects.html">Projects</a>
+          <a class="nav-link" href="education.html" aria-current="page">Education</a>
+          <a class="nav-link" href="skills.html">Skills</a>
+        </nav>
+        <div class="header-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Switch to dark theme" aria-pressed="false">◐</button>
+          <a href="Resume_Jerome_Warren_2026.pdf" id="downloadResume" class="btn" download>Download resume</a>
+          <a href="https://github.com/jwarre-syscall" target="_blank" rel="noopener" class="icon-link" title="GitHub">
+            <img src="assets/github.svg" alt="GitHub"/>
+          </a>
+          <a href="https://www.linkedin.com/in/jerome-warren-675184329/" target="_blank" rel="noopener" class="icon-link" title="LinkedIn">
+            <img src="assets/linkedin.svg" alt="LinkedIn"/>
+          </a>
+        </div>
+      </div>
+    </header>
 
-   <style>
-      .nav-link {
-         color: white;
-         margin: 0 20px;
-         text-decoration: none;
-         font-size: 18px;
-         transition: 0.3s;
-      }
+    <main class="container">
+      <section id="education">
+        <div class="section-box">
+          <h2>Education</h2>
+          <p><strong>Kent State University</strong><br>B.S. in Computer Science, Game Programming Concentration · Expected 2027</p>
+          <p>Coursework includes Introduction to Game Programming (Unity), Game Engine Concepts (C++), Computer Graphics (C++), Software Engineering (JavaScript), Human Interface Computing, Database Systems Design (SQL, phpMyAdmin), Data Structures, and Algorithms.</p>
+        </div>
+      </section>
+    </main>
 
-      .nav-link:hover {
-         color: #8A2BE2;
-      }
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Jerome Warren</div>
+    </footer>
 
-      .header-link {
-         color: white;
-         text-decoration: none;
-         transition: 0.3s;
-      }
-
-      .header-link:hover {
-         color: #8A2BE2;
-      }
-
-      .contact-link {
-         color: white;
-         text-decoration: none;
-         transition: 0.3s;
-      }
-
-      .contact-link:hover {
-         color: #8A2BE2;
-      }
-
-      .active {
-         color: #8A2BE2;
-         font-weight: bold;
-      }
-   </style>
-</head>
-<body style="background-color:#07001B;">
-   <h1 style="color:white; text-align:center;">
-      <a href="index.html" class="header-link">Jerome Warren</a>
-   </h1>
-
-   <nav style="text-align:center; margin:20px 0;">
-   <a href="about.html" class="nav-link">About</a>
-   <a href="experience.html" class="nav-link">Experience</a>
-   <a href="education.html" class="nav-link active">Education</a>
-   <a href="projects.html" class="nav-link">Projects</a>
-   <a href="skills.html" class="nav-link">Skills</a>
-   </nav>
-
-   <hr style="margin-top:20px;">
-   <hr style="margin:20px 0;">
-
-   <h2 style= "color:white; text-align:center;">Education</h2>
-   <hr style="margin:20px 0;">
-   <h3 style="color:white; text-align:center;">Kent State University</h3>
-   <h4 style="color:white; text-align:center;">August 2023 - Present, Kent State University</h4>
-   <p style="color:white; text-align:center;">I am currently an undergraduate working towards my degree in Computer Science with a concentration of game programming.</p>
-   <hr style="margin:20px 0;">
-
-   <address style="text-align:center; margin-top:20px; margin-bottom:40px;">
-      <h2>
-         <a href="https://github.com/jwarre-syscall" class="contact-link">
-            Contact Me
-         </a>
-      </h2>
-   </address>
-
-</body>
+    <script src="aero.js"></script>
+  </body>
 </html>
